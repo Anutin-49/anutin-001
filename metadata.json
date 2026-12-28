@@ -1,0 +1,6 @@
+{
+  "name": "Flood Rescue Engineer: วิศวกรพิชิตน้ำท่วม",
+  "description": "เกม 3D แนวจำลองวิศวกรรม ออกแบบและติดตั้งระบบระบายน้ำเพื่อป้องกันและแก้ไขปัญหาน้ำท่วมขังบนถนนในช่วงฝนตกหนัก",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
